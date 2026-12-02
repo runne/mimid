@@ -962,6 +962,7 @@ mod tests {
             &Parameters {
                 update_keys: Some(vec![signer.multikey()]),
                 next_key_hashes: None,
+                portable: false,
             },
             &signer,
             &[[seed; 32]],

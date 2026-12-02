@@ -259,6 +259,7 @@ impl Controller {
             &Parameters {
                 update_keys: Some(vec![signer.multikey()]),
                 next_key_hashes: None,
+                portable: false,
             },
             &signer,
             devices,
